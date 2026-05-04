@@ -1,7 +1,10 @@
 *{
     margin: 0;
+    padding: 10px;
 }
 
 body{
     background-color: rgb(23, 23, 23);
+    font-family: 'Courier New', Courier, monospace;
+    color: white;
 }
